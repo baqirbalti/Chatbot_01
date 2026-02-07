@@ -1,0 +1,8 @@
+# Security
+.env
+
+# Dependencies (Too big to upload)
+node_modules/
+dist/
+build/
+.DS_Store

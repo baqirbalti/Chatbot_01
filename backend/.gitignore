@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+
+# Ignore Data Storage (The folders you asked about)
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Ignore Vector Database (Heavy binary files)
+vector_store/*
+!vector_store/.gitkeep
